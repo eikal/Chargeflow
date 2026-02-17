@@ -1,0 +1,262 @@
+[
+  {
+    "transaction_id": "TXN001",
+    "order_id": "ORD001",
+    "timestamp": "2026-02-01T10:30:00Z",
+    "amount": 299.99,
+    "currency": "USD",
+    "status": "completed",
+    "payment_method": {
+      "type": "credit_card",
+      "provider": "Visa"
+    },
+    "error_code": null
+  },
+  {
+    "transaction_id": "TXN002",
+    "order_id": "ORD002",
+    "timestamp": "2026-02-01T11:15:00Z",
+    "amount": 149.50,
+    "currency": "USD",
+    "status": "completed",
+    "payment_method": {
+      "type": "debit_card",
+      "provider": "Mastercard"
+    },
+    "error_code": null
+  },
+  {
+    "transaction_id": "TXN003",
+    "order_id": "ORD003",
+    "timestamp": "2026-02-01T12:00:00Z",
+    "amount": 89.99,
+    "currency": "EUR",
+    "status": "failed",
+    "payment_method": {
+      "type": "credit_card",
+      "provider": "Visa"
+    },
+    "error_code": "INSUFFICIENT_FUNDS"
+  },
+  {
+    "transaction_id": "TXN004",
+    "order_id": "ORD004",
+    "timestamp": "2026-02-02T09:20:00Z",
+    "amount": 499.00,
+    "currency": "USD",
+    "status": "completed",
+    "payment_method": {
+      "type": "digital_wallet",
+      "provider": "PayPal"
+    },
+    "error_code": null
+  },
+  {
+    "transaction_id": "TXN005",
+    "order_id": "ORD005",
+    "timestamp": "2026-02-02T10:45:00Z",
+    "amount": 75.25,
+    "currency": "GBP",
+    "status": "completed",
+    "payment_method": {
+      "type": "debit_card",
+      "provider": "Visa"
+    },
+    "error_code": null
+  },
+  {
+    "transaction_id": "TXN006",
+    "order_id": "ORD006",
+    "timestamp": "2026-02-02T13:30:00Z",
+    "amount": 199.99,
+    "currency": "USD",
+    "status": "pending",
+    "payment_method": {
+      "type": "credit_card",
+      "provider": "Amex"
+    },
+    "error_code": null
+  },
+  {
+    "transaction_id": "TXN007",
+    "order_id": "ORD007",
+    "timestamp": "2026-02-03T08:15:00Z",
+    "amount": 350.00,
+    "currency": "USD",
+    "status": "completed",
+    "payment_method": {
+      "type": "credit_card",
+      "provider": "Visa"
+    },
+    "error_code": null
+  },
+  {
+    "transaction_id": "TXN008",
+    "order_id": "ORD008",
+    "timestamp": "2026-02-03T11:20:00Z",
+    "amount": 125.50,
+    "currency": "EUR",
+    "status": "failed",
+    "payment_method": {
+      "type": "digital_wallet",
+      "provider": "ApplePay"
+    },
+    "error_code": "CARD_DECLINED"
+  },
+  {
+    "transaction_id": "TXN009",
+    "order_id": "ORD009",
+    "timestamp": "2026-02-03T14:00:00Z",
+    "amount": 599.99,
+    "currency": "USD",
+    "status": "completed",
+    "payment_method": {
+      "type": "credit_card",
+      "provider": "Mastercard"
+    },
+    "error_code": null
+  },
+  {
+    "transaction_id": "TXN010",
+    "order_id": "ORD010",
+    "timestamp": "2026-02-04T09:30:00Z",
+    "amount": 45.00,
+    "currency": "USD",
+    "status": "completed",
+    "payment_method": {
+      "type": "debit_card",
+      "provider": "Visa"
+    },
+    "error_code": null
+  },
+  {
+    "transaction_id": "TXN011",
+    "order_id": "ORD011",
+    "timestamp": "2026-02-04T12:15:00Z",
+    "amount": 299.99,
+    "currency": "GBP",
+    "status": "failed",
+    "payment_method": {
+      "type": "credit_card",
+      "provider": "Visa"
+    },
+    "error_code": "EXPIRED_CARD"
+  },
+  {
+    "transaction_id": "TXN012",
+    "order_id": "ORD012",
+    "timestamp": "2026-02-04T15:45:00Z",
+    "amount": 899.00,
+    "currency": "USD",
+    "status": "completed",
+    "payment_method": {
+      "type": "digital_wallet",
+      "provider": "PayPal"
+    },
+    "error_code": null
+  },
+  {
+    "transaction_id": "TXN013",
+    "order_id": "ORD013",
+    "timestamp": "2026-02-05T10:00:00Z",
+    "amount": 159.99,
+    "currency": "EUR",
+    "status": "completed",
+    "payment_method": {
+      "type": "credit_card",
+      "provider": "Visa"
+    },
+    "error_code": null
+  },
+  {
+    "transaction_id": "TXN014",
+    "order_id": "ORD014",
+    "timestamp": "2026-02-05T11:30:00Z",
+    "amount": 89.50,
+    "currency": "USD",
+    "status": "pending",
+    "payment_method": {
+      "type": "debit_card",
+      "provider": "Mastercard"
+    },
+    "error_code": null
+  },
+  {
+    "transaction_id": "TXN015",
+    "order_id": "ORD015",
+    "timestamp": "2026-02-05T14:20:00Z",
+    "amount": 1200.00,
+    "currency": "USD",
+    "status": "completed",
+    "payment_method": {
+      "type": "credit_card",
+      "provider": "Amex"
+    },
+    "error_code": null
+  },
+  {
+    "transaction_id": "TXN016",
+    "order_id": "ORD016",
+    "timestamp": "2026-02-06T09:00:00Z",
+    "amount": 275.00,
+    "currency": "USD",
+    "status": "completed",
+    "payment_method": {
+      "type": "digital_wallet",
+      "provider": "GooglePay"
+    },
+    "error_code": null
+  },
+  {
+    "transaction_id": "TXN017",
+    "order_id": "ORD017",
+    "timestamp": "2026-02-06T12:30:00Z",
+    "amount": 450.50,
+    "currency": "GBP",
+    "status": "failed",
+    "payment_method": {
+      "type": "credit_card",
+      "provider": "Visa"
+    },
+    "error_code": "NETWORK_ERROR"
+  },
+  {
+    "transaction_id": "TXN018",
+    "order_id": "ORD018",
+    "timestamp": "2026-02-06T15:10:00Z",
+    "amount": 99.99,
+    "currency": "USD",
+    "status": "completed",
+    "payment_method": {
+      "type": "credit_card",
+      "provider": "Visa"
+    },
+    "error_code": null
+  },
+  {
+    "transaction_id": "TXN019",
+    "order_id": "ORD019",
+    "timestamp": "2026-02-07T08:45:00Z",
+    "amount": 175.25,
+    "currency": "EUR",
+    "status": "completed",
+    "payment_method": {
+      "type": "debit_card",
+      "provider": "Mastercard"
+    },
+    "error_code": null
+  },
+  {
+    "transaction_id": "TXN020",
+    "order_id": "ORD020",
+    "timestamp": "2026-02-07T11:00:00Z",
+    "amount": 550.00,
+    "currency": "USD",
+    "status": "completed",
+    "payment_method": {
+      "type": "credit_card",
+      "provider": "Visa"
+    },
+    "error_code": null
+  }
+]
