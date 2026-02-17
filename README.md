@@ -1,12 +1,12 @@
-# E-commerce Data Pipeline - MVP Edition
+# E-commerce Financial Data Processing Pipeline
 
-Minimal, clean implementation of an e-commerce data processing pipeline without development overhead.
+Python-based data processing pipeline for e-commerce financial data
 
 ## Quick Start
 
 ### Setup
 ```powershell
-cd mvp
+cd d:\vscode\chargeflow\mvp
 python -m venv venv
 .\venv\Scripts\Activate.ps1
 pip install -r requirements.txt
@@ -24,13 +24,38 @@ $env:PYTHONPATH = "."
 pytest tests/ -v
 ```
 
-## Features
+## Requirements Coverage
 
-- **Data Validation**: Pydantic models with comprehensive validation rules
-- **Data Loading**: Support for JSON and CSV formats with error handling
-- **Transformations**: Currency conversion, data enrichment, aggregations
-- **Analytics**: Daily metrics, chargeback analysis, payment method performance
-- **Quality Checks**: Data integrity validation and issue detection
+### Data Processing Pipeline
+- Processes three sources: `transactions.json`, `chargebacks.csv`, `orders.json`
+- Validates with Pydantic models
+- Transforms and enriches data
+- Analyzes business metrics
+- Prepares outputs for financial reporting
+- Includes data quality checks and error handling
+
+### Technical Requirements
+- Python 3.9+
+- Libraries: `pandas`, `pydantic`, `pytest`
+
+### Data Modeling
+- Validation rules:
+	- Transaction amounts must match order amounts
+	- Valid transaction statuses
+	- Valid timestamp ranges
+	- Currency validations
+
+### Data Transformation
+- Normalize transaction and order data
+- Match chargebacks with original transactions
+- Calculate payment success rates
+- Currency conversion to USD
+
+### Analysis
+- Daily transaction volume and value
+- Chargeback rates by payment method
+- Failed transaction analysis
+- Payment method performance
 
 ## Project Structure
 
@@ -42,17 +67,18 @@ mvp/
 │   ├── transformers.py      # Data transformation
 │   ├── analytics.py         # Business metrics
 │   └── pipeline.py          # Pipeline orchestration
-├── tests/                   # Comprehensive test suite
+├── tests/                   # Unit tests
 ├── data/                    # Sample data files
+├── docs/                    # AWS architecture diagram
 ├── requirements.txt         # Dependencies
-└── README.md               # This file
+└── README.md                # This file
 ```
 
 ## Sample Data
 
-- `data/transactions.json` - 20 payment transactions
-- `data/chargebacks.csv` - 12 chargeback disputes
-- `data/orders.json` - 20 orders with items
+- `data/transactions.json` - Payment transactions
+- `data/chargebacks.csv` - Chargeback and dispute data
+- `data/orders.json` - Order and payment details
 
 ## Supported Currencies
 
@@ -64,13 +90,6 @@ USD, EUR, GBP, JPY, AUD, CAD, CHF
 - `failed` - Transaction failed
 - `pending` - Awaiting processing
 
-## Payment Methods
+## AWS Architecture
 
-- `credit_card`
-- `debit_card`
-- `bank_transfer`
-- `digital_wallet`
-
----
-
-**Status**: MVP Edition - Clean, production-ready implementation
+See [docs/aws-architecture.md](docs/aws-architecture.md) for the deployment diagram and AWS design considerations.
